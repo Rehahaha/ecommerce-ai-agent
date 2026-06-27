@@ -1,0 +1,29 @@
+[
+  {
+    "order_id": "ORD20260428001",
+    "customer": "张三",
+    "status": "已发货",
+    "product_name": "轻盈运动蓝牙耳机",
+    "amount": 199,
+    "tracking_no": "SF123456789CN",
+    "carrier": "顺丰速运"
+  },
+  {
+    "order_id": "ORD20260428002",
+    "customer": "李四",
+    "status": "待发货",
+    "product_name": "学生办公轻薄笔记本",
+    "amount": 2999,
+    "tracking_no": "",
+    "carrier": ""
+  },
+  {
+    "order_id": "ORD20260428003",
+    "customer": "王五",
+    "status": "已签收",
+    "product_name": "家用意式咖啡机",
+    "amount": 899,
+    "tracking_no": "YT888866661CN",
+    "carrier": "圆通速递"
+  }
+]
